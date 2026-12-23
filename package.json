@@ -1,0 +1,14 @@
+{
+  "name": "hirematch",
+  "private": true,
+  "type": "module",
+  "workspaces": ["api", "web"],
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "check": "npm run check --workspaces",
+    "test": "npm test -w api",
+    "seed": "npm run seed -w api",
+    "eval": "npm run eval -w api",
+    "bench": "npm run bench -w api"
+  }
+}
